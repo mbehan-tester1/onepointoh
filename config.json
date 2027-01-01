@@ -1,56 +1,4 @@
 {
-  "site" : {
-    "description" : "Your home on the internet.",
-    "title" : "Your site name",
-    "language" : "en-IE",
-    "url" : "https://mbehan-tester1.github.io/onepointoh/"
-  },
-  "profile" : {
-    "bio" : "A little about you can go here.",
-    "links" : [
-      {
-        "label" : "RSS",
-        "url" : "feeds/rss.xml",
-        "emoji" : "🛰️"
-      },
-      {
-        "label" : "JSON Feed",
-        "url" : "feeds/feed.json",
-        "emoji" : "🛰️"
-      }
-    ],
-    "photoAlt" : "Placeholder silhouette for your profile photo",
-    "name" : "Your name here",
-    "location" : "Your location",
-    "handle" : ""
-  },
-  "theme" : {
-    "fontStylesheet" : "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800;900&display=swap",
-    "textScale" : 1,
-    "shadowDirection" : 180,
-    "shadowColor" : "rgba(0, 0, 0, 0.28)",
-    "fontFamily" : "\"Source Sans 3\", \"Source Sans Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
-    "radiusScale" : 1,
-    "palette" : "confetti",
-    "shadowScale" : 1
-  },
-  "features" : {
-    "hideNavigation" : false,
-    "postHandle" : true,
-    "hideProfile" : false,
-    "filterByEmoji" : true,
-    "postHoverRotation" : true,
-    "openmoji" : true,
-    "postHoverShadow" : true,
-    "postEmoji" : true
-  },
-  "assets" : {
-    "favicon32" : "assets/site/favicons/favicon-32.png",
-    "favicon16" : "assets/site/favicons/favicon-16.png",
-    "appleTouchIcon" : "assets/site/favicons/apple-touch-icon.png",
-    "profilePhoto" : "assets/site/profile-placeholder.jpg",
-    "shortcutIcon" : "assets/site/favicons/favicon.ico"
-  },
   "labels" : {
     "emptyFilter" : "Nothing in the feed matches that icon.",
     "code" : "Code",
@@ -106,5 +54,57 @@
     "pageNavigation" : "Page navigation",
     "feedsNavigation" : "Feeds",
     "missingPost" : "That post seems to have wandered off."
+  },
+  "theme" : {
+    "fontStylesheet" : "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800;900&display=swap",
+    "textScale" : 1,
+    "shadowDirection" : 180,
+    "shadowColor" : "rgba(0, 0, 0, 0.28)",
+    "fontFamily" : "\"Source Sans 3\", \"Source Sans Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "radiusScale" : 1,
+    "palette" : "confetti",
+    "shadowScale" : 1
+  },
+  "assets" : {
+    "favicon16" : "assets/site/3ea6b2e5-2a91-4275-ae13-c1f20fc47802/favicon-16.png",
+    "profilePhoto" : "assets/site/3ea6b2e5-2a91-4275-ae13-c1f20fc47802/profile.jpg",
+    "appleTouchIcon" : "assets/site/3ea6b2e5-2a91-4275-ae13-c1f20fc47802/apple-touch-icon.png",
+    "shortcutIcon" : "assets/site/3ea6b2e5-2a91-4275-ae13-c1f20fc47802/favicon-32.png",
+    "favicon32" : "assets/site/3ea6b2e5-2a91-4275-ae13-c1f20fc47802/favicon-32.png"
+  },
+  "site" : {
+    "url" : "https://mbehan-tester1.github.io/onepointoh/",
+    "description" : "Comedically obese",
+    "title" : "Homer's site",
+    "language" : "en-US"
+  },
+  "profile" : {
+    "photoAlt" : "A cartoon character with a yellow face, large white eyes, and a wide mouth. The character is looking to the left.",
+    "name" : "Homer",
+    "handle" : "",
+    "location" : "Oregon",
+    "bio" : "Comedically obese",
+    "links" : [
+      {
+        "label" : "RSS",
+        "url" : "feeds/rss.xml",
+        "emoji" : "🛰️"
+      },
+      {
+        "label" : "JSON Feed",
+        "url" : "feeds/feed.json",
+        "emoji" : "🛰️"
+      }
+    ]
+  },
+  "features" : {
+    "hideNavigation" : false,
+    "postHandle" : true,
+    "hideProfile" : false,
+    "filterByEmoji" : true,
+    "postHoverRotation" : true,
+    "openmoji" : true,
+    "postHoverShadow" : true,
+    "postEmoji" : true
   }
 }

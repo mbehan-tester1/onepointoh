@@ -1,17 +1,17 @@
 {
-  "title" : "Your site name",
-  "language" : "en-IE",
+  "home_page_url" : "https://mbehan-tester1.github.io/onepointoh",
+  "language" : "en-US",
   "version" : "https://jsonfeed.org/version/1.1",
-  "items" : [
-
-  ],
-  "description" : "Your home on the internet.",
-  "feed_url" : "https://mbehan-tester1.github.io/onepointoh/feeds/feed.json",
   "authors" : [
     {
       "url" : "https://mbehan-tester1.github.io/onepointoh",
-      "name" : "Your name here"
+      "name" : "Homer"
     }
   ],
-  "home_page_url" : "https://mbehan-tester1.github.io/onepointoh"
+  "title" : "Homer's site",
+  "items" : [
+
+  ],
+  "description" : "Comedically obese",
+  "feed_url" : "https://mbehan-tester1.github.io/onepointoh/feeds/feed.json"
 }
