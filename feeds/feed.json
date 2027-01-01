@@ -1,17 +1,17 @@
 {
-  "home_page_url" : "https://mbehan-tester1.github.io/onepointoh",
-  "language" : "en-US",
-  "version" : "https://jsonfeed.org/version/1.1",
   "authors" : [
     {
-      "url" : "https://mbehan-tester1.github.io/onepointoh",
-      "name" : "Homer"
+      "name" : "Homer",
+      "url" : "https://mbehan-tester1.github.io/onepointoh"
     }
   ],
-  "title" : "Homer's site",
   "items" : [
 
   ],
+  "feed_url" : "https://mbehan-tester1.github.io/onepointoh/feeds/feed.json",
+  "language" : "en-US",
   "description" : "Comedically obese",
-  "feed_url" : "https://mbehan-tester1.github.io/onepointoh/feeds/feed.json"
+  "version" : "https://jsonfeed.org/version/1.1",
+  "title" : "Homer's site",
+  "home_page_url" : "https://mbehan-tester1.github.io/onepointoh"
 }
