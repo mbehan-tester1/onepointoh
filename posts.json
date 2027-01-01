@@ -1,13 +1,24 @@
 [
   {
-    "date" : "2027-01-01",
-    "id" : "cf22fec1-59b4-464b-886e-a01975f2b60a",
+    "id" : "cce31307-61d2-4272-a92e-6f7ff30b37eb",
     "content" : [
       {
-        "text" : "Wooho",
-        "type" : "paragraph"
+        "type" : "paragraph",
+        "text" : "Testing GitHub decoupling refactor "
       }
     ],
-    "emoji" : "👀"
+    "date" : "2027-01-01",
+    "emoji" : "🤓"
+  },
+  {
+    "id" : "cf22fec1-59b4-464b-886e-a01975f2b60a",
+    "date" : "2027-01-01",
+    "emoji" : "👀",
+    "content" : [
+      {
+        "type" : "paragraph",
+        "text" : "Wooho"
+      }
+    ]
   }
 ]
